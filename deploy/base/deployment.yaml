@@ -12,6 +12,8 @@ spec:
       labels:
         app: n8n
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: dc02
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000
